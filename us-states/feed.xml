@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>US States Directory</title>
+    <link>https://vantavale-sites.pages.dev</link>
+    <description>Population, capital, area and facts for all 50 US states.</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 14 Dec 2026 17:07:01 +0000</lastBuildDate>
+    <item>
+      <title>Maryland facts: population, capital, area (MD)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/md-maryland.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Maine facts: population, capital, area (ME)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/me-maine.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Louisiana facts: population, capital, area (LA)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/la-louisiana.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kentucky facts: population, capital, area (KY)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/ky-kentucky.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kansas facts: population, capital, area (KS)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/ks-kansas.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Iowa facts: population, capital, area (IA)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/ia-iowa.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Indiana facts: population, capital, area (IN)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/in-indiana.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Illinois facts: population, capital, area (IL)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/il-illinois.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Idaho facts: population, capital, area (ID)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/id-idaho.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hawaii facts: population, capital, area (HI)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/hi-hawaii.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Georgia facts: population, capital, area (GA)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/ga-georgia.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Florida facts: population, capital, area (FL)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/fl-florida.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Delaware facts: population, capital, area (DE)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/de-delaware.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Connecticut facts: population, capital, area (CT)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/ct-connecticut.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Colorado facts: population, capital, area (CO)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/co-colorado.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>California facts: population, capital, area (CA)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/ca-california.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Arkansas facts: population, capital, area (AR)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/ar-arkansas.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Arizona facts: population, capital, area (AZ)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/az-arizona.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Alaska facts: population, capital, area (AK)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/ak-alaska.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Alabama facts: population, capital, area (AL)</title>
+      <link>https://vantavale-sites.pages.dev/us-states/al-alabama.html</link>
+      <pubDate>Mon, 14 Dec 2026 17:07:01 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
